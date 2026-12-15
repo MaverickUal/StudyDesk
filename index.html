@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Desk | Task planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><strong>✎ &nbsp;Study Desk</strong><time id="today"></time></header>
+    <h1>My task planner</h1>
+    <form>
+      <label for="title">New task</label>
+      <div class="entry"><input id="title" maxlength="120" required placeholder="e.g. Finish networking lab"><button>Add task</button></div>
+    </form>
+    <section aria-labelledby="list-title">
+      <div class="heading"><h2 id="list-title">My tasks</h2><select aria-label="Filter tasks"><option>All tasks</option><option>Open</option><option>Completed</option></select></div>
+      <p id="count" aria-live="polite"></p>
+      <ul></ul><p id="empty"></p>
+    </section>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
